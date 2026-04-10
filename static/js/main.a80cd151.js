@@ -21458,8 +21458,8 @@
           )
         );
       }),
-      fl = "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-      hl = "https://pump.fun/coin/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      fl = "0xd8dfb93998660f432071c3a9c9ccd004df219dc6",
+      hl = "https://app.uniswap.org/swap?chain=mainnet&inputCurrency=NATIVE&outputCurrency=0xd8dfb93998660f432071c3a9c9ccd004df219dc6",
       pl = "https://x.com/i/communities/2026209182526149110",
       ml = "https://www.tiktok.com/search?q=triple%20t&t=1771921358673",
       gl =
@@ -21544,7 +21544,7 @@
           className: t,
           fill: "currentColor",
           children: (0, Pn.jsx)("path", {
-            d: "M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z",
+            d: "M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z",
           }),
         });
       },
@@ -21586,7 +21586,7 @@
                   className: "w-full h-full object-cover",
                   "data-testid": "video-background",
                   children: (0, Pn.jsx)("source", {
-                    src: "https://customer-assets.emergentagent.com/job_brain-rot-king/artifacts/1m6eqk18_animate_this_202604041231.mov",
+                    src: "./video/main.mp4",
                     type: "video/mp4",
                   }),
                 }),
@@ -21665,16 +21665,7 @@
                   title: "X Community",
                   children: (0, Pn.jsx)(vl, { className: "w-7 h-7" }),
                 }),
-                (0, Pn.jsx)("a", {
-                  href: ml,
-                  target: "_blank",
-                  rel: "noopener noreferrer",
-                  className:
-                    "social-btn border-[#ff0050] text-[#00f2ea] hover:border-[#00f2ea]",
-                  "data-testid": "tiktok-link",
-                  title: "TikTok",
-                  children: (0, Pn.jsx)(bl, { className: "w-7 h-7" }),
-                }),
+
                 (0, Pn.jsx)("a", {
                   href: "https://t.me/TripleTCommunity",
                   target: "_blank",
@@ -21817,7 +21808,7 @@
                             className:
                               "font-mono text-base md:text-lg text-[#C2956A] leading-relaxed",
                             children:
-                              "A character blows up on TikTok, floods every timeline for a week, and then disappears like it never existed. I've watched this cycle play out hundreds of times.",
+                              "A character blows up on Internet, floods every timeline for a week, and then disappears like it never existed. I've watched this cycle play out hundreds of times.",
                           }),
                           (0, Pn.jsx)("p", {
                             className:
@@ -21893,25 +21884,25 @@
                       number: "1",
                       title: "Create a Wallet",
                       description:
-                        "Download Phantom or Solflare wallet and create a new wallet. Save your seed phrase safely.",
+                        "Download Metamask and create a new wallet. Save your seed phrase safely.",
                     },
                     {
                       number: "2",
-                      title: "Get SOL",
+                      title: "Get ETH",
                       description:
-                        "Buy SOL from an exchange like Coinbase or Binance and send it to your wallet address.",
+                        "Buy ETH from an exchange like Coinbase or Binance and send it to your wallet address.",
                     },
                     {
                       number: "3",
-                      title: "Go to PumpFun",
+                      title: "Go to Uniswap",
                       description:
-                        "Visit pump.fun and connect your wallet. Search for $TripleT or use our direct link.",
+                        "Visit app.uniswap.org and connect your wallet. Search for $TripleT or use our direct link.",
                     },
                     {
                       number: "4",
                       title: "Swap for $TripleT",
                       description:
-                        "Enter the amount of SOL you want to swap and confirm the transaction. Welcome aboard!",
+                        "Enter the amount of ETH you want to swap and confirm the transaction. Welcome aboard!",
                     },
                   ].map((e, t) =>
                     (0, Pn.jsxs)(
@@ -21956,7 +21947,7 @@
                     className:
                       "btn-primary inline-flex items-center gap-3 px-12 py-5 text-2xl",
                     "data-testid": "buy-button-secondary",
-                    children: [(0, Pn.jsx)(Hs, { size: 24 }), "BUY ON PUMPFUN"],
+                    children: [(0, Pn.jsx)(Hs, { size: 24 }), "BUY ON UNISWAP"],
                   }),
                 }),
                 (0, Pn.jsx)(xl, {}),
@@ -22026,14 +22017,14 @@
                           ],
                         }),
                         (0, Pn.jsxs)("a", {
-                          href: ml,
+                          href: "https://t.me/triplet_Portal",
                           target: "_blank",
                           rel: "noopener noreferrer",
                           className:
                             "btn-secondary px-6 py-3 flex items-center gap-2 border-[#ff0050] text-[#00f2ea] hover:bg-[#ff0050] hover:text-white",
                           children: [
                             (0, Pn.jsx)(bl, { className: "w-5 h-5" }),
-                            "TikTok",
+                            "Telegram",
                           ],
                         }),
                       ],

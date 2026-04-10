@@ -6,16 +6,16 @@ import { Copy, Check, ExternalLink, ChevronDown } from "lucide-react";
 import { Toaster, toast } from "sonner";
 
 // Constants
-const CA = "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump";
+const CA = "0xd8dfb93998660f432071c3a9c9ccd004df219dc6";
 const BUY_URL =
-  "https://pump.fun/coin/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump";
+  "https://app.uniswap.org/swap?chain=mainnet&inputCurrency=NATIVE&outputCurrency=0xd8dfb93998660f432071c3a9c9ccd004df219dc6";
 const X_URL = "https://x.com/i/communities/2026209182526149110";
 const TIKTOK_URL = "https://www.tiktok.com/search?q=triple%20t&t=1771921358673";
 const TELEGRAM_URL = "https://t.me/TripleTCommunity";
 const LOGO_URL =
   "https://customer-assets.emergentagent.com/job_brain-rot-king/artifacts/126fyov5_image.png";
 const VIDEO_BG_URL =
-  "https://customer-assets.emergentagent.com/job_brain-rot-king/artifacts/1m6eqk18_animate_this_202604041231.mov";
+  "./video/main.mp4";
 const LORE_BG_URL =
   "https://customer-assets.emergentagent.com/job_brain-rot-king/artifacts/4ceiliw9_image.png";
 const HOWTOBUY_BG_URL =
@@ -239,16 +239,7 @@ const HeroSection = () => {
         >
           <XIcon className="w-7 h-7" />
         </a>
-        <a
-          href={TIKTOK_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="social-btn border-[#ff0050] text-[#00f2ea] hover:border-[#00f2ea]"
-          data-testid="tiktok-link"
-          title="TikTok"
-        >
-          <TikTokIcon className="w-7 h-7" />
-        </a>
+
         <a
           href={TELEGRAM_URL}
           target="_blank"
@@ -352,7 +343,7 @@ const LoreSection = () => (
               Memes come and go. That's the nature of internet.
             </p>
             <p className="font-mono text-base md:text-lg text-[#C2956A] leading-relaxed">
-              A character blows up on TikTok, floods every timeline for a week,
+              A character blows up on Internet, floods every timeline for a week,
               and then disappears like it never existed. I've watched this cycle
               play out hundreds of times.
             </p>
@@ -385,25 +376,25 @@ const HowToBuySection = () => {
       number: "1",
       title: "Create a Wallet",
       description:
-        "Download Phantom or Solflare wallet and create a new wallet. Save your seed phrase safely.",
+        "Download Metamask and create a new wallet. Save your seed phrase safely.",
     },
     {
       number: "2",
-      title: "Get SOL",
+      title: "Get ETH",
       description:
-        "Buy SOL from an exchange like Coinbase or Binance and send it to your wallet address.",
+        "Buy ETH from an exchange like Coinbase or Binance and send it to your wallet address.",
     },
     {
       number: "3",
-      title: "Go to PumpFun",
+      title: "Go to Uniswap",
       description:
-        "Visit pump.fun and connect your wallet. Search for $TripleT or use our direct link.",
+        "Visit app.uniswap.org and connect your wallet. Search for $TripleT or use our direct link.",
     },
     {
       number: "4",
       title: "Swap for $TripleT",
       description:
-        "Enter the amount of SOL you want to swap and confirm the transaction. Welcome aboard!",
+        "Enter the amount of ETH you want to swap and confirm the transaction. Welcome aboard!",
     },
   ];
 
@@ -469,7 +460,7 @@ const HowToBuySection = () => {
             data-testid="buy-button-secondary"
           >
             <ExternalLink size={24} />
-            BUY ON PUMPFUN
+            BUY ON UNISWAP
           </a>
         </motion.div>
         <ScrollArrow />
@@ -515,15 +506,7 @@ const FooterSection = () => (
           >
             <XIcon className="w-5 h-5" />X
           </a>
-          <a
-            href={TIKTOK_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary px-6 py-3 flex items-center gap-2 border-[#ff0050] text-[#00f2ea] hover:bg-[#ff0050] hover:text-white"
-          >
-            <TikTokIcon className="w-5 h-5" />
-            TikTok
-          </a>
+
         </div>
       </div>
 
