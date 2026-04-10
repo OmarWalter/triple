@@ -21460,7 +21460,7 @@
       }),
       fl = "0xd8dfb93998660f432071c3a9c9ccd004df219dc6",
       hl = "https://app.uniswap.org/swap?chain=mainnet&inputCurrency=NATIVE&outputCurrency=0xd8dfb93998660f432071c3a9c9ccd004df219dc6",
-      pl = "https://x.com/i/communities/2026209182526149110",
+      pl = "https://x.com/TripleTtoken",
       ml = "https://www.tiktok.com/search?q=triple%20t&t=1771921358673",
       gl =
         "https://customer-assets.emergentagent.com/job_brain-rot-king/artifacts/126fyov5_image.png",

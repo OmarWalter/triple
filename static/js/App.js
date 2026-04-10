@@ -9,7 +9,7 @@ import { Toaster, toast } from "sonner";
 const CA = "0xd8dfb93998660f432071c3a9c9ccd004df219dc6";
 const BUY_URL =
   "https://app.uniswap.org/swap?chain=mainnet&inputCurrency=NATIVE&outputCurrency=0xd8dfb93998660f432071c3a9c9ccd004df219dc6";
-const X_URL = "https://x.com/i/communities/2026209182526149110";
+const X_URL = "https://x.com/TripleTtoken";
 const TIKTOK_URL = "https://www.tiktok.com/search?q=triple%20t&t=1771921358673";
 const TELEGRAM_URL = "https://t.me/TripleTCommunity";
 const LOGO_URL =
