@@ -1,0 +1,294 @@
+/* Triple T - Custom Styles */
+
+/* Hero section with tropical night background */
+.hero-bg {
+  background: linear-gradient(
+      180deg,
+      rgba(26, 26, 26, 0.7) 0%,
+      rgba(26, 26, 26, 0.9) 50%,
+      rgba(26, 26, 26, 1) 100%
+    ),
+    url("https://images.unsplash.com/photo-1551962271-c27a4db293bb?auto=format&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Stars decoration */
+.stars {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #e5ba7f;
+  border-radius: 50%;
+  animation: star-twinkle 2s ease-in-out infinite;
+}
+
+/* Moon glow effect */
+.moon-glow {
+  box-shadow: 0 0 20px rgba(229, 186, 127, 0.3),
+    0 0 40px rgba(229, 186, 127, 0.2), 0 0 60px rgba(229, 186, 127, 0.1);
+}
+
+/* Logo container */
+.logo-container {
+  position: relative;
+  display: inline-block;
+}
+
+.logo-container::after {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: radial-gradient(
+    circle,
+    rgba(229, 186, 127, 0.2) 0%,
+    transparent 70%
+  );
+  z-index: -1;
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* Palm tree silhouettes */
+.palm-left,
+.palm-right {
+  position: absolute;
+  bottom: 0;
+  width: 200px;
+  height: 300px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Marquee container */
+.marquee-container {
+  background-color: #e5ba7f;
+  border-top: 4px solid #3f2b1e;
+  border-bottom: 4px solid #3f2b1e;
+  overflow: hidden;
+}
+
+/* Social button icons */
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border: 3px solid;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.social-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  transform: translateY(100%);
+  transition: transform 0.2s ease;
+}
+
+.social-btn:hover::before {
+  transform: translateY(0);
+}
+
+.social-btn svg {
+  position: relative;
+  z-index: 1;
+  transition: color 0.2s ease;
+}
+
+.social-btn:hover svg {
+  color: #000;
+}
+
+/* Contract address box */
+.ca-box {
+  background: rgba(63, 43, 30, 0.5);
+  border: 2px dashed #c2956a;
+  backdrop-filter: blur(10px);
+  position: relative;
+}
+
+.ca-box::before {
+  content: "CA";
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: #1a1a1a;
+  padding: 0 10px;
+  font-family: "Bangers", cursive;
+  color: #e5ba7f;
+  font-size: 14px;
+}
+
+/* How to buy steps */
+.step-card {
+  position: relative;
+  padding-left: 60px;
+}
+
+.step-number {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Bangers", cursive;
+  font-size: 28px;
+  color: #1a1a1a;
+  background: #e5ba7f;
+  border: 3px solid #3f2b1e;
+}
+
+/* Lore section */
+.lore-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.lore-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+      135deg,
+      rgba(30, 58, 95, 0.9) 0%,
+      rgba(10, 22, 40, 0.95) 100%
+    ),
+    url("https://images.unsplash.com/photo-1763272117701-9d4357ff0687?auto=format&w=800&q=60");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.5;
+}
+
+/* Gallery film strip effect */
+.gallery-strip {
+  position: relative;
+}
+
+.gallery-strip::before,
+.gallery-strip::after {
+  content: "";
+  display: block;
+  height: 24px;
+  background: repeating-linear-gradient(
+    90deg,
+    #3f2b1e 0px,
+    #3f2b1e 15px,
+    #1a1a1a 15px,
+    #1a1a1a 30px
+  );
+  border-top: 3px solid #3f2b1e;
+  border-bottom: 3px solid #3f2b1e;
+}
+
+/* Copy button animation */
+.copy-success {
+  animation: copy-flash 0.3s ease;
+}
+
+@keyframes copy-flash {
+  0%,
+  100% {
+    background-color: transparent;
+  }
+  50% {
+    background-color: rgba(229, 186, 127, 0.3);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-bg {
+    background-attachment: scroll;
+  }
+
+  .logo-container::after {
+    inset: -10px;
+  }
+}
+
+/* Handmade aesthetic - rough edges */
+.rough-edge {
+  clip-path: polygon(
+    0% 2%,
+    3% 0%,
+    7% 1%,
+    12% 0%,
+    18% 2%,
+    25% 0%,
+    32% 1%,
+    40% 0%,
+    48% 2%,
+    55% 0%,
+    62% 1%,
+    70% 0%,
+    78% 2%,
+    85% 0%,
+    92% 1%,
+    97% 0%,
+    100% 2%,
+    100% 98%,
+    97% 100%,
+    92% 99%,
+    85% 100%,
+    78% 98%,
+    70% 100%,
+    62% 99%,
+    55% 100%,
+    48% 98%,
+    40% 100%,
+    32% 99%,
+    25% 100%,
+    18% 98%,
+    12% 100%,
+    7% 99%,
+    3% 100%,
+    0% 98%
+  );
+}
+
+/* Soup pot glow */
+.soup-glow {
+  filter: drop-shadow(0 0 20px rgba(255, 140, 0, 0.5));
+}
+
+/* Drum animation */
+.drum-container {
+  animation: drum-beat 0.8s ease-in-out infinite;
+}
+
+/* Text shadow for better readability */
+.text-shadow {
+  text-shadow: 2px 2px 0px #000, 4px 4px 0px rgba(0, 0, 0, 0.3);
+}
+
+.text-shadow-sm {
+  text-shadow: 1px 1px 0px #000;
+}
+
+/* Tropical decorations */
+.tropical-gradient {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(10, 22, 40, 0.5) 50%,
+    rgba(10, 22, 40, 1) 100%
+  );
+}
