@@ -11,7 +11,7 @@ const BUY_URL =
   "https://app.uniswap.org/swap?chain=mainnet&inputCurrency=NATIVE&outputCurrency=0xd8dfb93998660f432071c3a9c9ccd004df219dc6";
 const X_URL = "https://x.com/TripleTtoken";
 const TIKTOK_URL = "https://www.tiktok.com/search?q=triple%20t&t=1771921358673";
-const TELEGRAM_URL = "https://t.me/TripleTCommunity";
+const TELEGRAM_URL = "https://t.me/TripleT_Portal";
 const LOGO_URL =
   "https://customer-assets.emergentagent.com/job_brain-rot-king/artifacts/126fyov5_image.png";
 const VIDEO_BG_URL =
@@ -29,7 +29,7 @@ const AUDIO_URL =
 const IntroPage = ({ onEnter }) => {
   return (
     <motion.div
-      className="fixed inset-0 z-50 bg-[#1A1A1A] flex flex-col items-center justify-center"
+      classNamFe="fixed inset-0 z-50 bg-[#1A1A1A] flex flex-col items-center justify-center"
       exit={{ opacity: 0 }}
       transition={{ duration: 0.5 }}
     >

@@ -21667,7 +21667,7 @@
                 }),
 
                 (0, Pn.jsx)("a", {
-                  href: "https://t.me/TripleTCommunity",
+                  href: "https://t.me/TripleT_Portal",
                   target: "_blank",
                   rel: "noopener noreferrer",
                   className:
